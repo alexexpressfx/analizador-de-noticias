@@ -1,0 +1,8 @@
+
+{
+  "name": "AI Trading Noticias Gallagher",
+  "description": "Analizador IA de horarios de operativa recomendados según calendario de noticias",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
